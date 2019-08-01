@@ -57,7 +57,9 @@ We'll do our best to give a quick feedback - bear in mind we're a small team, th
 ### Git
 
 [Gitkraken](https://www.gitkraken.com/)
+
 [Github Desktop](https://desktop.github.com/)
+
 [Sourcetree](https://www.sourcetreeapp.com/)
 
 ### Coding
@@ -65,5 +67,7 @@ We'll do our best to give a quick feedback - bear in mind we're a small team, th
 There are a lot of tools to help in editing the files - some of them offer integration with terminal and other tools. Here are some alternatives:
 
 [VS Code](https://alternativeto.net/software/visual-studio-code/)
+
 [Webstorm](https://www.jetbrains.com/webstorm/promo/?gclid=CjwKCAjwm4rqBRBUEiwAwaWjjFPojlKd6gF4AJaHr79alREonOUlUFzQzLs0H1LqL7ROL5Ps6w4yaxoC1KAQAvD_BwE&gclsrc=aw.ds)
+
 [Atom](https://atom.io/)
