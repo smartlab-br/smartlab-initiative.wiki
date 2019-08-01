@@ -1,0 +1,61 @@
+Welcome to the smartlab-initiative wiki!
+
+# What is smartlab-initiative
+
+This repository holds the code for the fron-end of the [Smartlab Initiative](https://smartlabbr.org). We invite all the community to join us in our mission and contribute. To do so, we recommend reading [this](https://github.com/MarcDiethelm/contributing/blob/master/README.md) first.
+
+# Creating a local environment
+
+To run the project locally, you'll need to download and install [node (with npm)](https://nodejs.org/en/), if you don't have it, and go through some setup first.
+
+## Fork & Clone smartlab-initiative
+
+## Create a reference to the platform content repository
+
+### If you don't want to change the content
+
+If you don't want to work in the content, just set an environment variable:
+
+GIT_VIEWCONF_TAG_URL=https://raw.githubusercontent.com/smartlab-br/smartlab-initiative-viewconf/master/
+
+### To be able to change the content
+
+Otherwise, if you want to be able to change the content and see it working locally, you have to fork and clone [this repository](https://github.com/smartlab-br/smartlab-initiative-viewconf) under the /app/static/ folder.
+
+## Subscribe to datahub-api & acidentometros-api
+
+## Set environment variables
+
+DATAHUB_API_BASE_URL = <the endpoint to the datahub-api>
+DATAHUB_APP_KEY = <your application credential obtained in the subscription step>
+      
+ACIDENTOMETROS_API_BASE_URL = <the endpoint to the datahub-api>
+ACIDENTOMETROS_APP_KEY = <your application credential obtained in the subscription step>
+
+## Run the project
+
+Go to the app folder and run scripts for installing and building the project:
+
+`$ cd app
+$ npm install
+$ npm run dev`
+
+## I can see it running! Now what?
+
+You can start contributing! Just make sure to create a pull request to the **contrib** branch, otherwise it may be dismissed. We strongly recommend adding automated tests to the codebase.
+
+## Some tools you can use
+
+### Git
+
+[Gitkraken](https://www.gitkraken.com/)
+[Github Desktop](https://desktop.github.com/)
+[Sourcetree](https://www.sourcetreeapp.com/)
+
+### Coding
+
+There are a lot of tools to help in editing the files - some of them offer integration with terminal and other tools. Here are some alternatives:
+
+[VS Code](https://alternativeto.net/software/visual-studio-code/)
+[Webstorm](https://www.jetbrains.com/webstorm/promo/?gclid=CjwKCAjwm4rqBRBUEiwAwaWjjFPojlKd6gF4AJaHr79alREonOUlUFzQzLs0H1LqL7ROL5Ps6w4yaxoC1KAQAvD_BwE&gclsrc=aw.ds)
+[Atom](https://atom.io/)
