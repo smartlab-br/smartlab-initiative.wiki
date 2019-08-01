@@ -54,6 +54,16 @@ You can start contributing! Just make sure to create a pull request to the **con
 
 We'll do our best to give a quick feedback - bear in mind we're a small team, though.
 
+### How to contribute
+
+There are plenty of ways to contribute to opensource projects, as we can read in [this post](https://opensource.guide/how-to-contribute/). Some examples:
+
+1. Translation of content (editing smartlab-initiative-viewconf yamls);
+2. Code optimization;
+3. Enhancing unit testing coverage;
+4. Proposing new features and
+5. Repository and code documentation.
+
 ### Attention to the working repository!
 
 If you're working in the `smartlab-initiative-viewconf` repository, make sure you're running git commands (pushes, branching, sending pull-requests) from it. Since in some cases you may have nested repositories, it's a common mistake to change the files and forget that the inner one is actually completely independent.
