@@ -52,6 +52,10 @@ You can start contributing! Just make sure to create a pull request to the **con
 
 We'll do our best to give a quick feedback - bear in mind we're a small team, though.
 
+### Attention to the working repository!
+
+If you're working in the `smartlab-initiative-viewconf` repository, make sure you're running git commands (pushes, branching, sending pull-requests) from it. Since in some cases you may have nested repositories, it's a common mistake to change the files and forget that the inner one is actually completely independent.
+
 ## Some tools you can use
 
 ### Git
