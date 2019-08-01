@@ -16,7 +16,9 @@ To run the project locally, you'll need to download and install [node (with npm)
 
 If you don't want to work in the content, just set an environment variable:
 
+```
 GIT_VIEWCONF_TAG_URL=https://raw.githubusercontent.com/smartlab-br/smartlab-initiative-viewconf/master/
+```
 
 ### To be able to change the content
 
@@ -26,19 +28,23 @@ Otherwise, if you want to be able to change the content and see it working local
 
 ## Step 4. Set environment variables
 
-```DATAHUB_API_BASE_URL = <the endpoint to the datahub-api>
+```
+DATAHUB_API_BASE_URL = <the endpoint to the datahub-api>
 DATAHUB_APP_KEY = <your application credential obtained in the subscription step>
       
 ACIDENTOMETROS_API_BASE_URL = <the endpoint to the datahub-api>
-ACIDENTOMETROS_APP_KEY = <your application credential obtained in the subscription step>```
+ACIDENTOMETROS_APP_KEY = <your application credential obtained in the subscription step>
+```
 
 ## Run the project
 
 Go to the app folder and run scripts for installing and building the project:
 
-```$ cd app
+```
+$ cd app
 $ npm install
-$ npm run dev```
+$ npm run dev
+```
 
 ## I can see it running! Now what?
 
