@@ -1,6 +1,6 @@
 Welcome to the smartlab-initiative wiki!
 
-# What is smartlab-initiative
+# What is smartlab-initiative?
 
 This repository holds the code for the fron-end of the [Smartlab Initiative](https://smartlabbr.org). We invite all the community to join us in our mission and contribute. To do so, we recommend reading [this](https://github.com/MarcDiethelm/contributing/blob/master/README.md) first.
 
@@ -8,9 +8,9 @@ This repository holds the code for the fron-end of the [Smartlab Initiative](htt
 
 To run the project locally, you'll need to download and install [node (with npm)](https://nodejs.org/en/), if you don't have it, and go through some setup first.
 
-## Fork & Clone smartlab-initiative
+## Step 1. Fork & Clone smartlab-initiative
 
-## Create a reference to the platform content repository
+## Step 2. Create a reference to the platform content repository
 
 ### If you don't want to change the content
 
@@ -22,23 +22,23 @@ GIT_VIEWCONF_TAG_URL=https://raw.githubusercontent.com/smartlab-br/smartlab-init
 
 Otherwise, if you want to be able to change the content and see it working locally, you have to fork and clone [this repository](https://github.com/smartlab-br/smartlab-initiative-viewconf) under the /app/static/ folder.
 
-## Subscribe to datahub-api & acidentometros-api
+## Step 3. Subscribe to datahub-api & acidentometros-api
 
-## Set environment variables
+## Step 4. Set environment variables
 
-DATAHUB_API_BASE_URL = <the endpoint to the datahub-api>
+```DATAHUB_API_BASE_URL = <the endpoint to the datahub-api>
 DATAHUB_APP_KEY = <your application credential obtained in the subscription step>
       
 ACIDENTOMETROS_API_BASE_URL = <the endpoint to the datahub-api>
-ACIDENTOMETROS_APP_KEY = <your application credential obtained in the subscription step>
+ACIDENTOMETROS_APP_KEY = <your application credential obtained in the subscription step>```
 
 ## Run the project
 
 Go to the app folder and run scripts for installing and building the project:
 
-`$ cd app
+```$ cd app
 $ npm install
-$ npm run dev`
+$ npm run dev```
 
 ## I can see it running! Now what?
 
