@@ -10,6 +10,8 @@ To run the project locally, you'll need to download and install [node (with npm)
 
 ## Step 1. Fork & Clone smartlab-initiative
 
+Please, read [this](https://help.github.com/en/articles/fork-a-repo) to better understand why and how to fork a project.
+
 ## Step 2. Create a reference to the platform content repository
 
 ### If you don't want to change the content
