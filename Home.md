@@ -50,7 +50,7 @@ $ npm run dev
 
 ## I can see it running! Now what?
 
-You can start contributing! Just make sure to create a pull request to the **contrib** branch, otherwise it may be dismissed. We strongly recommend adding automated tests to the codebase.
+You can start contributing! Just make sure to create a pull request to the **contrib** branch, otherwise it may be dismissed. We strongly recommend adding automated tests to the codebase. Read [this](https://help.github.com/en/articles/creating-a-pull-request) to understand better about pull requests.
 
 We'll do our best to give a quick feedback - bear in mind we're a small team, though.
 
