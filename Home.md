@@ -22,7 +22,7 @@ GIT_VIEWCONF_TAG_URL=https://raw.githubusercontent.com/smartlab-br/smartlab-init
 
 ### To be able to change the content
 
-Otherwise, if you want to be able to change the content and see it working locally, you have to fork and clone [this repository](https://github.com/smartlab-br/smartlab-initiative-viewconf) under the /app/static/ folder.
+Otherwise, if you want to be able to change the content and see it working locally, you have to fork and clone [this repository](https://github.com/smartlab-br/smartlab-initiative-viewconf) under the `/app/static/` dir.
 
 ## Step 3. Subscribe to datahub-api & acidentometros-api
 
@@ -36,7 +36,7 @@ ACIDENTOMETROS_API_BASE_URL = <the endpoint to the datahub-api>
 ACIDENTOMETROS_APP_KEY = <your application credential obtained in the subscription step>
 ```
 
-## Run the project
+## Step 5. Run the project
 
 Go to the app folder and run scripts for installing and building the project:
 
@@ -49,6 +49,8 @@ $ npm run dev
 ## I can see it running! Now what?
 
 You can start contributing! Just make sure to create a pull request to the **contrib** branch, otherwise it may be dismissed. We strongly recommend adding automated tests to the codebase.
+
+We'll do our best to give a quick feedback - bear in mind we're a small team, though.
 
 ## Some tools you can use
 
