@@ -2,7 +2,7 @@ Welcome to the smartlab-initiative wiki!
 
 # What is smartlab-initiative?
 
-This repository holds the code for the fron-end of the [Smartlab Initiative](https://smartlabbr.org). We invite all the community to join us in our mission and contribute. To do so, we recommend reading [this](https://github.com/MarcDiethelm/contributing/blob/master/README.md) first.
+This repository holds the code for the front-end of the [Smartlab Initiative](https://smartlabbr.org). We invite all the community to join us in our mission and contribute. To do so, we recommend reading [this](https://github.com/MarcDiethelm/contributing/blob/master/README.md) first.
 
 # Creating a local environment
 
