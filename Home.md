@@ -70,6 +70,12 @@ There are plenty of ways to contribute to opensource projects, as we can read in
 
 If you're working in the `smartlab-initiative-viewconf` repository, make sure you're running git commands (pushes, branching, sending pull-requests) from it. Since in some cases you may have nested repositories, it's a common mistake to change the files and forget that the inner one is actually completely independent.
 
+### Do I need to be in a team to collaborate?
+
+No, you don't! This is an opensource project and we intend to keep it as democratic as we can. Anyone can clone, fork and send pull requests to our repositories. We'll check the PR code quality and if it can be merged without breaking stuff. As long as the PR is clean and sent to the correct branch (```contrib```), we'll do our best to approve it timely.
+
+Eventually, we'll come up with a policy to add people to our ranks, as committers. When we do so, the access will be granted per repository or team (with a set of repositories under their responsibility).
+
 ## Some tools you can use
 
 ### Git
