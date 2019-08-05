@@ -28,7 +28,7 @@ Otherwise, if you want to be able to change the content and see it working local
 
 ## Step 3. Subscribe to datahub-api & acidentometros-api
 
-At the moment, we're working in a self-service subscription. Until it becomes a reality, please, send us an e-mail (smartlab-dev@mpt.mp.br) - we'll be glad to provide you with an API Key. Remember, though, that the access is not guaranteed - we may want to know you a little better.
+At the moment, we're working in a self-service subscription. Until it becomes a reality, please, send us an e-mail (smartlab-dev@mpt.mp.br) - we'll be glad to provide you with an API Key. Remember, though, that the access is not guaranteed - we might want to know you a little better (where you're from, if you're representing an organization, if there are more people in the organization that will use the data and so on...).
 
 ## Step 4. Set environment variables
 
